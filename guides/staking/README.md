@@ -26,9 +26,9 @@ Stake the CLI token for one of your projects to give that project a **tier**: a 
 
 A tier applies to one project (and its environments, such as staging). The discount comes off what that project is charged for compute, memory, storage, bandwidth and GPUs. It doesn't apply to things CLI pays someone else for: domains, AI model tokens, email, marketplace hires and payments to other services. An idle project gets nothing off.
 
-### Tiers and perks (default settings)
+### Tiers and project perks on clicloud.app
 
-![The four staking tiers and what each gives a project](screenshots/01-tiers.png)
+![The Staking page's tiers table](screenshots/01-tiers.png)
 
 ## 2. How tier weight works
 
@@ -51,6 +51,24 @@ The top of the page then shows what's **Staked**, the project's **Tier** and its
 
 **Without a CLI account:** on [app.clicloud.app/stake](https://app.clicloud.app/stake) anyone can see the tiers, connect a wallet, and relock or withdraw its positions. To stake, press **Sign in to choose your project**, or paste the project's ID into **CLI project ID** (from the project's Settings, or the address bar: `prj_…`). CLI checks the project exists before your wallet is asked to sign.
 
+The screenshots below use the page's demo mode (`?demo=1`), which shows sample positions with a **Demo** label and never touches a wallet.
+
+### Open Staking and connect your wallet
+
+![The Staking page before a wallet is connected](screenshots/03-staking-page.png)
+
+### Your stake, your project's tier, its discount
+
+![Staked amount, tier and hosting discount in demo mode](screenshots/04-your-tier.png)
+
+### No CLI account? app.clicloud.app/stake
+
+![The public staking page](screenshots/05-no-account.png)
+
+### Amount, project, lock, then Stake
+
+![The Stake form with an amount, a project and the 180-day lock picked](screenshots/06-stake-form.png)
+
 ## 4. Relock, move or withdraw
 
 Each stake is a **position**, listed under **Your positions** with its amount, its lock, the tier weight it adds, and whether it's **Locked**, **Lock ended** or **Not counting**.
@@ -61,15 +79,19 @@ Each stake is a **position**, listed under **Your positions** with its amount, i
 
 Only your wallet can withdraw your stake. Nobody else can move it, CLI included.
 
+### Your positions: locked, or ready to relock or withdraw
+
+![Two positions, one locked and one whose lock ended](screenshots/07-positions.png)
+
 ### A position's life
 
-![Stake, locked, lock ended, relock or withdraw](screenshots/03-lifecycle.png)
+![Stake, locked, lock ended, relock or withdraw](screenshots/08-lifecycle.png)
 
 ## 5. From your agent or the API
 
 ### Check a project's tier, or build a stake for your wallet to sign
 
-![Staking API calls](screenshots/04-api.png)
+![Staking API calls](screenshots/09-api.png)
 
 ## Questions
 
