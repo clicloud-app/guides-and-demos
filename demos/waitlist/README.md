@@ -2,7 +2,6 @@
 
 A sign-up page that saves emails to Postgres, with a private page to see them and download them as CSV. One template call creates the app, the database, the connection between them and a password for the admin page.
 
-- Live demo: https://waitlist-a78992.clicloud.dev
 - Code: [clicloud-app/starters/waitlist](https://github.com/clicloud-app/starters/tree/main/waitlist)
 
 ## Who it's for
@@ -64,4 +63,4 @@ Point the Landing page template's button at this page's address, and you have a 
 - Code: [clicloud-app/starters/waitlist](https://github.com/clicloud-app/starters/tree/main/waitlist)
 - [All guides and demos](../..) · [Getting started](../../getting-started) · [Docs](https://clicloud.app/docs) · [Starters guide](https://clicloud.app/docs/starters)
 
-Screenshots taken on 22 December 2026 from the live demo on CLI.
+Screenshots taken on 22 December 2026 from a live deploy on CLI.

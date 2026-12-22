@@ -2,7 +2,6 @@
 
 A working Next.js app (App Router, server actions) with a notes page stored in Postgres. Deploy it, then make it yours: it's the shortest path from `create-next-app` to a real app with a real database, online.
 
-- Live demo: https://web-ba4515.clicloud.dev
 - Code: [clicloud-app/starters/nextjs-postgres](https://github.com/clicloud-app/starters/tree/main/nextjs-postgres)
 
 ## Who it's for
@@ -53,4 +52,4 @@ See [Databases and backups](../../guides/databases-and-backups) for querying, ba
 - Code: [clicloud-app/starters/nextjs-postgres](https://github.com/clicloud-app/starters/tree/main/nextjs-postgres)
 - [All guides and demos](../..) · [Getting started](../../getting-started) · [Docs](https://clicloud.app/docs) · [Starters guide](https://clicloud.app/docs/starters)
 
-Screenshots taken on 22 December 2026 from the live demo on CLI.
+Screenshots taken on 22 December 2026 from a live deploy on CLI.

@@ -54,4 +54,4 @@ CHECK_URL   the page the example job checks
 - Code: [clicloud-app/starters/cron-worker](https://github.com/clicloud-app/starters/tree/main/cron-worker)
 - [All guides and demos](../..) · [Getting started](../../getting-started) · [Docs](https://clicloud.app/docs) · [Starters guide](https://clicloud.app/docs/starters)
 
-Screenshots taken on 22 December 2026 from the live demo on CLI.
+Screenshots taken on 22 December 2026 from a live deploy on CLI.

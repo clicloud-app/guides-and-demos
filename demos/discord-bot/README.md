@@ -55,4 +55,4 @@ Your agent never needs the token: the hosted connectors refuse to store secrets 
 - Code: [clicloud-app/starters/discord-bot](https://github.com/clicloud-app/starters/tree/main/discord-bot)
 - [All guides and demos](../..) · [Getting started](../../getting-started) · [Docs](https://clicloud.app/docs) · [Starters guide](https://clicloud.app/docs/starters)
 
-Screenshots taken on 22 December 2026 from the live demo on CLI.
+Screenshots taken on 22 December 2026 from a live deploy on CLI.

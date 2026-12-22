@@ -2,7 +2,6 @@
 
 A Python API with `GET` and `POST /items` stored in Postgres, and interactive docs at `/docs`. A clean starting point for a Python backend: typed request bodies, a connection pool, a health check that tests the database, and errors that don't leak connection details.
 
-- Live demo: https://api-46bd54.clicloud.dev/docs
 - Code: [clicloud-app/starters/fastapi](https://github.com/clicloud-app/starters/tree/main/fastapi)
 
 ## Who it's for
@@ -59,4 +58,4 @@ curl https://<your-address>/items
 - Code: [clicloud-app/starters/fastapi](https://github.com/clicloud-app/starters/tree/main/fastapi)
 - [All guides and demos](../..) · [Getting started](../../getting-started) · [Docs](https://clicloud.app/docs) · [Starters guide](https://clicloud.app/docs/starters)
 
-Screenshots taken on 22 December 2026 from the live demo on CLI.
+Screenshots taken on 22 December 2026 from a live deploy on CLI.

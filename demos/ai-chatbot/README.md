@@ -56,4 +56,4 @@ AI_MODEL          the model (default gpt-4o-mini)
 - Code: [clicloud-app/starters/ai-chat](https://github.com/clicloud-app/starters/tree/main/ai-chat)
 - [All guides and demos](../..) · [Getting started](../../getting-started) · [Docs](https://clicloud.app/docs) · [Starters guide](https://clicloud.app/docs/starters)
 
-Screenshots taken on 22 December 2026 from the live demo on CLI.
+Screenshots taken on 22 December 2026 from a live deploy on CLI.

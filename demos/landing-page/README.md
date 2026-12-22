@@ -60,4 +60,4 @@ It runs on the smallest plan (0.25 CPU, 256 MB, about $0.03 an hour while awake)
 - Code: [clicloud-app/starters/landing-page](https://github.com/clicloud-app/starters/tree/main/landing-page)
 - [All guides and demos](../..) · [Getting started](../../getting-started) · [Docs](https://clicloud.app/docs) · [Starters guide](https://clicloud.app/docs/starters)
 
-Screenshots taken on 22 December 2026 from the live demo on CLI.
+Screenshots taken on 22 December 2026 from a live deploy on CLI.

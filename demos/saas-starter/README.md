@@ -2,7 +2,6 @@
 
 A Next.js app where people sign in with an emailed code and keep their own notes in Postgres, and get a welcome email. Sign-in and email are CLI's: no auth provider to sign up for, no email service to wire up. It's the skeleton of a SaaS with the boring parts done.
 
-- Live demo: https://web-2-a737f8.clicloud.dev
 - Code: [clicloud-app/starters/saas](https://github.com/clicloud-app/starters/tree/main/saas)
 
 ## Who it's for
@@ -60,4 +59,4 @@ APP_NAME          the name in the header and emails
 - Code: [clicloud-app/starters/saas](https://github.com/clicloud-app/starters/tree/main/saas)
 - [All guides and demos](../..) · [Getting started](../../getting-started) · [Docs](https://clicloud.app/docs) · [Starters guide](https://clicloud.app/docs/starters)
 
-Screenshots taken on 22 December 2026 from the live demo on CLI.
+Screenshots taken on 22 December 2026 from a live deploy on CLI.
