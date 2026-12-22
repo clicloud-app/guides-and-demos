@@ -51,7 +51,7 @@ The top of the page then shows what's **Staked**, the project's **Tier** and its
 
 **Without a CLI account:** on [app.clicloud.app/stake](https://app.clicloud.app/stake) anyone can see the tiers, connect a wallet, and relock or withdraw its positions. To stake, press **Sign in to choose your project**, or paste the project's ID into **CLI project ID** (from the project's Settings, or the address bar: `prj_…`). CLI checks the project exists before your wallet is asked to sign.
 
-The screenshots below use the page's demo mode (`?demo=1`), which shows sample positions with a **Demo** label and never touches a wallet.
+The stake form and positions screenshots show sample numbers (marked **Demo**), so you can see a filled-in form and existing positions; on clicloud.app the page always shows your real stake.
 
 ### Open Staking and connect your wallet
 
