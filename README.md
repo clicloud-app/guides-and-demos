@@ -6,6 +6,31 @@ Guides and demos for [CLI](https://clicloud.app), the cloud for apps, databases 
 
 **[Getting started with CLI](getting-started)**: signing in, creating a project, putting an app online, and where everything lives in the dashboard, step by step in 37 screenshots.
 
+## Guides
+
+| Guide | What it covers |
+|---|---|
+| [Connect your AI agent](guides/connect-your-agent) | Claude, ChatGPT, Codex, Gemini, Cursor and VS Code side by side, then the limits, approvals and undo that keep an agent in its lane |
+| [Going live](guides/going-live) | Your own domain, the two DNS records, Cloudflare's grey cloud, HTTPS and a www redirect, with clicloud.app as the worked example |
+| [Billing and the agent wallet](guides/billing-and-wallet) | Where your credit is, adding it by card or USDC, alerts, budgets and forecasts, and how agents spend (and when they have to ask) |
+| [Databases and backups](guides/databases-and-backups) | Creating and connecting a database, querying it, daily backups, restoring and taking your data with you |
+| [When something breaks](guides/when-something-breaks) | Roll back, undo, read the logs, ask CLI what happened, and the sleep and credit checks |
+
+## Web app demos
+
+The starter templates, each running live (or, where it needs your own keys, shown step by step).
+
+| Demo | What it does |
+|---|---|
+| [Landing page](demos/landing-page) | A one-page site with a headline, features and a sign-up button, online in a minute |
+| [Waitlist + Postgres](demos/waitlist) | A sign-up page that saves emails to Postgres, with a private admin page and CSV download |
+| [AI chatbot](demos/ai-chatbot) | A chat page that talks to an AI model with your own instructions |
+| [Discord bot](demos/discord-bot) | A discord.js bot with slash commands, running around the clock |
+| [Next.js + Postgres](demos/nextjs-postgres) | A Next.js app with a notes page stored in Postgres |
+| [SaaS starter](demos/saas-starter) | Email-code sign-in, per-user data in Postgres and welcome emails, with nothing else to set up |
+| [FastAPI + Postgres](demos/fastapi-postgres) | A Python API with interactive docs at /docs |
+| [Cron worker](demos/cron-worker) | A Python job on a schedule, with every run's output in the dashboard |
+
 ## Agent demos
 
 Each demo is one of CLI's one-click templates running live. Its folder has the pitch, captioned screenshots, how to launch your own (dashboard, AI agent or terminal), its settings and how to take it live.
