@@ -13,6 +13,7 @@ Guides and demos for [CLI](https://clicloud.app), the cloud for apps, databases 
 | [Connect your AI agent](guides/connect-your-agent) | Claude, ChatGPT, Codex, Gemini, Cursor and VS Code side by side, then the limits, approvals and undo that keep an agent in its lane |
 | [Going live](guides/going-live) | Your own domain, the two DNS records, Cloudflare's grey cloud, HTTPS and a www redirect, with clicloud.app as the worked example |
 | [Billing and the agent wallet](guides/billing-and-wallet) | Where your credit is, adding it by card or USDC, alerts, budgets and forecasts, and how agents spend (and when they have to ask) |
+| [Staking CLI](guides/staking) | Staking the CLI token for a project: tiers and their hosting discounts, locks and tier weight, staking, relocking and withdrawing (no yield, not financial advice) |
 | [Databases and backups](guides/databases-and-backups) | Creating and connecting a database, querying it, daily backups, restoring and taking your data with you |
 | [When something breaks](guides/when-something-breaks) | Roll back, undo, read the logs, ask CLI what happened, and the sleep and credit checks |
 
