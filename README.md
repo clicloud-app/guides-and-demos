@@ -67,6 +67,19 @@ Apps on Base that hold no private keys: they read the chain, and anything that m
 | [NFT mint page](demos/base-mint-page) | A mint page for your collection; collectors mint from their own wallet |
 | [USDC checkout](demos/base-usdc-checkout) | Payment links in USDC, marked paid when the money arrives, with signed webhooks |
 
+## CoinGecko demos
+
+Apps built on [CoinGecko](https://www.coingecko.com)'s market and onchain data. Each one can pay CoinGecko per call over x402 from USDC in its project, with no API key, and shows every call and what it cost. Not made by or affiliated with CoinGecko.
+
+| Demo | What it does |
+|---|---|
+| [Gecko Agent](demos/gecko-agent) | Watches your coins, Base tokens and trending pools, and alerts on big moves |
+| [Portfolio](demos/gecko-portfolio) | Live value of any Base wallets: balances from the chain, prices from CoinGecko |
+| [Pool Radar + Postgres](demos/gecko-pool-radar) | New pools with real liquidity, volume and buyers in their first hour, with live charts |
+| [Token Score API](demos/gecko-token-score) | A 0–100 token health score with its reasons, sold per call over x402 |
+| [Token Hub](demos/gecko-token-hub) | A live home page for a token: price, stats, chart, pools, links and a Buy button |
+| [Market Brief + Postgres](demos/gecko-market-brief) | A daily market brief from live data, written by AI or as plain numbers |
+
 The code for every template is in [clicloud-app/starters](https://github.com/clicloud-app/starters).
 
 ## Links
