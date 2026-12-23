@@ -51,7 +51,7 @@ The top of the page then shows what's **Staked**, the project's **Tier** and its
 
 **Without a CLI account:** on [app.clicloud.app/stake](https://app.clicloud.app/stake) anyone can see the tiers, connect a wallet, and relock or withdraw its positions. To stake, press **Sign in to choose your project**, or paste the project's ID into **CLI project ID** (from the project's Settings, or the address bar: `prj_…`). CLI checks the project exists before your wallet is asked to sign.
 
-The stake form and positions screenshots show sample numbers (marked **Demo**), so you can see a filled-in form and existing positions; on clicloud.app the page always shows your real stake.
+The screenshots are of a real 15,000 CLI stake for a project, locked for 30 days: enough to show a position, though well short of a tier.
 
 ### Open Staking and connect your wallet
 
@@ -59,7 +59,7 @@ The stake form and positions screenshots show sample numbers (marked **Demo**), 
 
 ### Your stake, your project's tier, its discount
 
-![Staked amount, tier and hosting discount in demo mode](screenshots/04-your-tier.png)
+![Staked amount, the project's tier and its hosting discount](screenshots/04-your-tier.png)
 
 ### No CLI account? app.clicloud.app/stake
 
@@ -67,7 +67,7 @@ The stake form and positions screenshots show sample numbers (marked **Demo**), 
 
 ### Amount, project, lock, then Stake
 
-![The Stake form with an amount, a project and the 180-day lock picked](screenshots/06-stake-form.png)
+![The Stake form with 15,000 CLI for the CLI project and the 30-day lock](screenshots/06-stake-form.png)
 
 ## 4. Relock, move or withdraw
 
@@ -79,9 +79,9 @@ Each stake is a **position**, listed under **Your positions** with its amount, i
 
 Only your wallet can withdraw your stake. Nobody else can move it, CLI included.
 
-### Your positions: locked, or ready to relock or withdraw
+### Your positions
 
-![Two positions, one locked and one whose lock ended](screenshots/07-positions.png)
+![A 15,000 CLI position locked until Jan 21, 2027](screenshots/07-positions.png)
 
 ### A position's life
 
