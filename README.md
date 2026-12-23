@@ -31,6 +31,14 @@ The starter templates, each running live (or, where it needs your own keys, show
 | [SaaS starter](demos/saas-starter) | Email-code sign-in, per-user data in Postgres and welcome emails, with nothing else to set up |
 | [FastAPI + Postgres](demos/fastapi-postgres) | A Python API with interactive docs at /docs |
 | [Cron worker](demos/cron-worker) | A Python job on a schedule, with every run's output in the dashboard |
+| [Blog](demos/blog) | A Markdown blog with an RSS feed: every file in posts/ is a post |
+| [Link in bio](demos/link-in-bio) | One page of your links for social profiles, set up from variables |
+| [Link shortener + Postgres](demos/url-shortener) | Short links on your own domain, with how often each was opened |
+| [Webhook inbox + Postgres](demos/webhook-inbox) | See exactly what Stripe, GitHub or any service sends to a webhook |
+| [Contact form + Postgres](demos/contact-form) | Saves messages, emails them to you and lists them on a private page |
+| [REST API + Postgres](demos/rest-api) | A JSON API with create, read, update and delete behind an API key |
+| [AI summarizer](demos/ai-summarizer) | A summary and key points of any text or link, as a page and an API |
+| [Telegram bot](demos/telegram-bot) | A Telegram bot that answers with an AI model, or echoes without one |
 
 ## Agent demos
 
@@ -45,6 +53,18 @@ Each demo is one of CLI's one-click templates running live. Its folder has the p
 | [Base Keeper](demos/base-keeper) | Runs upkeeps and scheduled calls on Base, simulating every transaction first |
 | [Treasury Watch](demos/base-treasury-watch) | Balances, runway, large transfers and signer changes for a team's Safes on Base |
 | [Farcaster Publisher](demos/base-farcaster-publisher) | Casts your agents' alerts and a daily Base digest on Farcaster |
+
+## Base app demos
+
+Apps on Base that hold no private keys: they read the chain, and anything that moves funds happens in the user's own wallet.
+
+| Demo | What it does |
+|---|---|
+| [Paid API (x402)](demos/base-x402-api) | Sell an API per call in USDC; CLI's paywall takes the payment, so you write normal routes |
+| [Token-gated page](demos/base-token-gate) | Holders of your token or NFT sign in with their wallet to see members-only content |
+| [Token indexer](demos/base-token-indexer) | Every transfer of an ERC-20 in your own Postgres: top holders, history and a JSON API |
+| [NFT mint page](demos/base-mint-page) | A mint page for your collection; collectors mint from their own wallet |
+| [USDC checkout](demos/base-usdc-checkout) | Payment links in USDC, marked paid when the money arrives, with signed webhooks |
 
 The code for every template is in [clicloud-app/starters](https://github.com/clicloud-app/starters).
 
