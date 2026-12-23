@@ -39,6 +39,7 @@ The starter templates, each running live (or, where it needs your own keys, show
 | [REST API + Postgres](demos/rest-api) | A JSON API with create, read, update and delete behind an API key |
 | [AI summarizer](demos/ai-summarizer) | A summary and key points of any text or link, as a page and an API |
 | [Telegram bot](demos/telegram-bot) | A Telegram bot that answers with an AI model, or echoes without one |
+| [Data Judge](demos/data-judge) | An AI judge for training data: keep, correct or discard, with blind human checks before its verdicts count. Inspired by [Sapien](https://www.sapien.io) |
 
 ## Agent demos
 
